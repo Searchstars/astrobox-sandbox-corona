@@ -1,0 +1,38 @@
+{
+  "item": {
+    "id": "corona",
+    "restype": "canopus",
+    "name": "系列模块操。。。",
+    "description": "Bbb",
+    "preview": [
+      "media/images.png"
+    ],
+    "icon": "media/zmjjkk-220x220-fitcontain-q99-gb283-s1.png.webp",
+    "cover": "media/image_3x2.png",
+    "author": [
+      {
+        "name": "Searchstars",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "0.3.10",
+      "file_name": "downloads/corona-0.3.10.canopus",
+      "versionCode": 13,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "unlisted": {
+      "mode": "hidden"
+    }
+  }
+}
